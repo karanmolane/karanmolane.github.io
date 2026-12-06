@@ -1,307 +1,304 @@
 <!DOCTYPE html>
 <html lang="en">
-  <style>
-  .hero {
-    position: relative;
-    min-height: 70vh;
-    display: flex;
-    align-items: center;
-    padding: 80px 6vw;
-    color: #f0f6ff;
-    background:
-      linear-gradient(90deg, rgba(4,6,14,.88) 0%, rgba(4,6,14,.55) 45%, rgba(4,6,14,.15) 100%),
-      url("images/hero-bg.webp") center / cover no-repeat;
-  }
-  .hero-inner {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    max-width: 1100px;
-    width: 100%;
-    margin: 0 auto;
-  }
-  .hero-photo {
-    width: 180px;
-    height: 180px;
-    flex: 0 0 auto;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #5abeff;
-    box-shadow: 0 0 28px rgba(90, 190, 255, .35);
-  }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 6px; }
-  .hero .role { color: #5abeff; font-size: 1.25rem; margin: 0 0 10px; }
-  .hero .tagline { color: #b9c6dc; margin: 0 0 22px; max-width: 46ch; }
-  .hero .btn {
-    display: inline-block;
-    padding: 12px 22px;
-    border-radius: 999px;
-    background: #e63c50;
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
-    margin-right: 10px;
-  }
-  .hero .btn.ghost { background: transparent; border: 2px solid #5abeff; color: #5abeff; }
-
-  @media (max-width: 720px) {
-    .hero { padding: 56px 20px; text-align: center;
-      background:
-        linear-gradient(180deg, rgba(4,6,14,.75), rgba(4,6,14,.9)),
-        url("images/hero-bg.webp") 62% center / cover no-repeat; }
-    .hero-inner { flex-direction: column; gap: 22px; }
-    .hero-photo { width: 140px; height: 140px; }
-    .hero .btn { margin: 6px 4px; }
-  }
-</style>
-  <head>portfolio-snippet.html</head>
 <head>
-<meta charset="UTF-8">
-<title>Karan Molane (Obito) | MERN Stack Developer</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio of Karan Molane (Obito) - Computer Science student and aspiring MERN stack freelancer building full-stack and AI projects.">
-<meta property="og:title" content="Karan Molane (Obito) | MERN Stack Developer">
-<meta property="og:description" content="Full-stack projects, Python + AI builds, and freelance availability.">
-<meta property="og:url" content="https://karanmolane.is-a.dev">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karan Molane | AI Full Stack Developer (MERN)</title>
+<meta name="description" content="Karan Molane is an AI Full Stack Developer (MERN) from Karmala, Maharashtra. Open to internships and freelance projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--mute:#8b949e;--acc:#58a6ff;--chip:#21262d}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;font-family:'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
-nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(13,17,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.logo{font-weight:700;font-size:1.1rem;color:var(--text)}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{color:var(--mute);font-size:.92rem}nav ul a:hover{color:var(--text);text-decoration:none}
-nav .hire{background:var(--acc);color:#0d1117;padding:5px 14px;border-radius:20px;font-weight:600}
-section{max-width:960px;margin:0 auto;padding:80px 20px 10px;text-align:center}
-h2{font-size:2rem;margin:0 0 8px}
-.sub{color:var(--mute);max-width:600px;margin:0 auto 36px}
-.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding-top:40px}
-.avatar{width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,#58a6ff,#8957e5);display:grid;place-items:center;font-size:3rem;font-weight:700;color:#0d1117;margin-bottom:10px}
-.hero h1{font-size:2.8rem;margin:0}
-.roles{color:var(--acc);font-size:1.25rem;min-height:1.9rem;margin:0}
-.hero p.lead{color:var(--mute);max-width:560px;margin:6px 0 16px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.btn{padding:10px 22px;border-radius:8px;border:1px solid var(--acc);color:var(--acc);font-weight:600}
-.btn.fill{background:var(--acc);color:#0d1117}.btn:hover{text-decoration:none;opacity:.85}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;text-align:left;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-4px);border-color:var(--acc)}
-.cat{display:inline-block;background:var(--chip);color:var(--acc);font-size:.75rem;padding:3px 10px;border-radius:20px;margin-bottom:10px}
-.card h3{margin:0 0 8px}.card p{color:#9198a1;font-size:.95rem;margin:0 0 14px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.tags span{background:var(--chip);color:var(--acc);font-size:.8rem;padding:4px 10px;border-radius:20px}
-.status{color:var(--mute);font-size:.85rem;font-style:italic}
-.skillgroup{text-align:left;margin-bottom:26px}
-.skillgroup h3{font-size:1.05rem;margin:0 0 12px;color:#f0f0f0}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:20px;font-size:.9rem}
-.chip img{width:20px;height:20px}
-.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
-.res a.card{color:var(--text);text-align:center}.res a.card:hover{text-decoration:none}
-.res .ic{font-size:1.8rem}.res small{color:var(--mute);display:block;margin-top:4px}
-.offer .card{text-align:center;cursor:pointer;font:inherit;color:var(--text);width:100%}
-.offer .ic{font-size:2rem}
-form{max-width:560px;margin:0 auto;display:grid;gap:14px;text-align:left}
-label{font-size:.9rem;color:var(--mute)}
-input,textarea,select{width:100%;margin-top:4px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;color:var(--text);font:inherit}
-input:focus,textarea:focus,select:focus{outline:none;border-color:var(--acc)}
-button.btn{cursor:pointer;background:var(--acc);color:#0d1117;border:0;font:inherit;font-weight:600}
-.social{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:6px}
-footer{padding:60px 20px 30px;text-align:center;color:var(--mute);font-size:.85rem}
-@media(max-width:640px){nav ul{display:none}.hero h1{font-size:2.2rem}}
+:root{
+  --paper:#EEF1F6; --white:#fff; --ink:#14213D; --muted:#4A5672; --line:#CBD3E3;
+  --cobalt:#2F54EB; --cobalt-d:#1E3BB8; --amber:#F5A524; --mint:#1E9E6A;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:40px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(238,241,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:800 1.15rem var(--display);text-decoration:none;letter-spacing:-.02em}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav ul a{text-decoration:none;font-weight:500;font-size:.97rem;color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+nav .cta{background:var(--ink);color:#fff;padding:8px 18px;border-radius:999px}
+nav .cta:hover{background:var(--cobalt);color:#fff}
+@media(max-width:720px){nav ul li:not(:last-child){display:none}}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.role{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-weight:600;font-size:.92rem;margin-bottom:22px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(30,158,106,.18)}
+h1{font-size:clamp(2.8rem,8vw,5.4rem);font-weight:800;margin-bottom:20px}
+.hero p.intro{color:var(--muted);max-width:52ch;margin-bottom:30px;font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:12px;border:2px solid var(--ink);transition:transform .15s,background .15s}
+.btn.primary{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.btn.primary:hover{background:var(--cobalt-d);border-color:var(--cobalt-d)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn:active{transform:scale(.97)}
+
+/* request pipeline: the one memorable element */
+.pipe{background:var(--ink);color:#fff;border-radius:20px;padding:26px 24px;position:relative}
+.pipe h2{font-size:1rem;font-weight:700;color:#AEB9D6;margin-bottom:18px;letter-spacing:0}
+.photo{width:68px;height:68px;border-radius:50%;object-fit:cover;border:3px solid var(--amber);float:right;margin:-6px 0 0 12px;background:var(--cobalt);color:#fff;font:800 1.3rem var(--display);display:grid;place-items:center}
+.steps{list-style:none;display:grid;gap:0;position:relative}
+.steps li{display:flex;align-items:center;gap:14px;padding:11px 0;position:relative;opacity:.35;animation:lit .5s forwards}
+.steps li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--amber);flex:none;z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:6px;top:30px;width:2px;height:calc(100% - 14px);background:#34456E}
+.steps b{font-family:var(--display);font-size:1.05rem;min-width:84px}
+.steps span{color:#AEB9D6;font-size:.92rem}
+.steps li:nth-child(1){animation-delay:.3s}.steps li:nth-child(2){animation-delay:.9s}
+.steps li:nth-child(3){animation-delay:1.5s}.steps li:nth-child(4){animation-delay:2.1s}
+@keyframes lit{to{opacity:1}}
+
+/* projects */
+.feature{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:32px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;margin-bottom:28px}
+@media(max-width:760px){.feature{grid-template-columns:1fr;padding:24px}}
+.feature h3{font-size:1.8rem;margin:8px 0 12px}
+.feature p{color:var(--muted);margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-bottom:20px}
+.tags li{background:var(--paper);border:1px solid var(--line);padding:3px 12px;border-radius:8px;font-size:.88rem;font-weight:500}
+.hud{background:var(--ink);border-radius:14px;min-height:190px;display:grid;place-items:center;position:relative;overflow:hidden}
+.hud i{position:absolute;border-radius:50%;border:2px solid var(--amber)}
+.hud i:nth-child(1){width:150px;height:150px;border-style:dashed;animation:spin 18s linear infinite}
+.hud i:nth-child(2){width:96px;height:96px;border-color:var(--cobalt);border-width:4px}
+.hud i:nth-child(3){width:34px;height:34px;background:var(--amber);border:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.status{display:inline-block;font-weight:600;font-size:.85rem;padding:3px 12px;border-radius:999px}
+.s-built{background:#D6F3E6;color:#0E6B45}
+.s-wip{background:#FFEBC7;color:#8A5A00}
+.s-idea{background:#DDE4FA;color:#1E3BB8}
+.rows{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.row{display:grid;grid-template-columns:1.1fr 2fr auto;gap:20px;padding:22px 26px;align-items:center;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row h3{font-size:1.2rem}
+.row p{color:var(--muted);font-size:.97rem}
+.row small{display:block;color:var(--muted);font-size:.85rem;margin-top:4px}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:8px}}
+
+/* skills */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.skill{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px}
+.skill h3{font-size:1.15rem;margin-bottom:4px}
+.skill .lvl{font-size:.88rem;font-weight:600;margin-bottom:14px;display:block}
+.lvl.use{color:var(--mint)}.lvl.learn{color:#B87400}
+.skill ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.skill li{display:flex;align-items:center;gap:7px;background:var(--paper);padding:5px 11px;border-radius:8px;font-size:.92rem;font-weight:500}
+.skill img{width:18px;height:18px}
+
+/* hire */
+.hire-box{background:var(--cobalt);color:#fff;border-radius:24px;padding:48px 36px}
+.hire-box h2{color:#fff}
+.hire-box .lead{color:#DCE4FF}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.opts a{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:20px;text-decoration:none;transition:background .15s}
+.opts a:hover{background:rgba(255,255,255,.24)}
+.opts b{display:block;font:700 1.15rem var(--display);margin-bottom:4px}
+.opts span{font-size:.95rem;color:#DCE4FF}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+.links{list-style:none;display:grid;gap:10px;margin-top:8px}
+.links a{display:flex;justify-content:space-between;background:var(--white);border:1px solid var(--line);padding:13px 18px;border-radius:12px;text-decoration:none;font-weight:600}
+.links a:hover{border-color:var(--cobalt);color:var(--cobalt)}
+form{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(47,84,235,.3);border-color:var(--cobalt)}
+textarea{min-height:130px;resize:vertical}
+#msg{font-weight:600;min-height:1.4em}
+#msg.ok{color:var(--mint)}#msg.err{color:#C0392B}
+button.btn{cursor:pointer;font:inherit;font-weight:600}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.93rem}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .steps li{opacity:1}
+}
 </style>
 </head>
 <body>
 
-<nav>
-  <a class="logo" href="#home">Obito</a>
-  <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#resources">Resources</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a class="hire" href="#hire">Hire Me</a></li>
-  </ul>
-</nav>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#home">Karan Molane</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="cta" href="#hire">Hire me</a></li>
+    </ul>
+  </nav>
+</header>
 
-<section id="home" class="hero">
-  <div class="avatar">K</div>
-  <h1>Karan Molane <span style="color:var(--mute);font-weight:400">(Obito)</span></h1>
-  <p class="roles" id="roles">MERN Stack Developer</p>
-  <p class="lead">Second-year B.Tech Computer Science student from Karmala, Maharashtra. I build full-stack web apps and Python + AI projects, and I'm getting ready to take on freelance work.</p>
-  <div class="btns">
-    <a class="btn fill" href="#contact">Let's Talk</a>
-    <a class="btn" href="#projects">View Projects</a>
+<main id="home">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="role"><span class="dot"></span>Open to internships and freelance work</p>
+      <h1>Karan Molane</h1>
+      <p class="intro"><strong>AI Full Stack Developer (MERN).</strong> I'm a second-year B.Tech Computer Science student in Karmala, Maharashtra. I build web apps with React and Node.js, and add AI features with Python and LLM APIs.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Start a conversation</a>
+        <a class="btn ghost" href="#projects">See my projects</a>
+        <a class="btn ghost" href="Karan_Molane_Resume.pdf">Download resume</a>
+      </div>
+    </div>
+    <aside class="pipe" aria-label="How I build an AI-powered app">
+      <img class="photo" src="images/profile.jpg" alt="Portrait of Karan Molane" onerror="this.outerHTML='<div class=&quot;photo&quot; role=&quot;img&quot; aria-label=&quot;Karan Molane&quot;>KM</div>'">
+      <h2>How one request travels through my apps</h2>
+      <ol class="steps">
+        <li><b>React</b><span>User types a request</span></li>
+        <li><b>Express</b><span>Node API checks and routes it</span></li>
+        <li><b>MongoDB</b><span>Stores and fetches the data</span></li>
+        <li><b>LLM</b><span>AI writes the answer back</span></li>
+      </ol>
+    </aside>
   </div>
 </section>
 
 <section id="projects">
-  <h2>My Projects</h2>
-  <p class="sub">Things I've built while learning - web apps, AI tools and team projects.</p>
-  <div class="grid">
-    <div class="card">
-      <span class="cat">AI / Desktop</span>
-      <h3>JARVIS AI Assistant</h3>
-      <p>Voice-controlled desktop assistant with app launching, system monitoring, long-term memory and a custom animated Iron Man-style HUD.</p>
-      <div class="tags"><span>Python</span><span>Tkinter</span><span>OpenCV</span><span>Groq API</span></div>
-      <a href="https://github.com/karanmolane/jarvis-ai-assistant" target="_blank" rel="noopener">View on GitHub</a>
-    </div>
-    <div class="card">
-      <span class="cat">Full Stack</span>
-      <h3>Student Management System</h3>
-      <p>Team project for managing student records with CRUD operations, backed by full SRS and project report documentation.</p>
-      <div class="tags"><span>Flask</span><span>SQLite</span><span>HTML/CSS/JS</span></div>
-      <span class="status">Repo coming soon</span>
-    </div>
-    <div class="card">
-      <span class="cat">Web App</span>
-      <h3>Zippy Dispatch</h3>
-      <p>Responsive delivery service website with a clean landing page and service sections.</p>
-      <div class="tags"><span>HTML</span><span>CSS</span></div>
-      <span class="status">Repo coming soon</span>
-    </div>
-    <div class="card">
-      <span class="cat">Concept / Marketplace</span>
-      <h3>SERV-ALL</h3>
-      <p>A universal servicing marketplace ("Uber for servicing") for gadgets, appliances and vehicles, with real-time bidding that shows the top 3 offers from nearby shops.</p>
-      <div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>WebSockets</span><span>React Native</span></div>
-      <span class="status">Concept / in design</span>
-    </div>
-    <div class="card">
-      <span class="cat">Full Stack</span>
-      <h3>Cafe Management System</h3>
-      <p>A cafe management web app, planned along the lines of the Student Management System, with documentation in progress.</p>
-      <div class="tags"><span>Python</span><span>Web</span></div>
-      <span class="status">In progress</span>
-    </div>
-    <div class="card">
-      <span class="cat">Computer Vision</span>
-      <h3>CCTV Smart Attendance System</h3>
-      <p>Concept design for automatic attendance from CCTV feeds using face detection and recognition, with embeddings stored in a vector database.</p>
-      <div class="tags"><span>YOLOv8</span><span>ArcFace</span><span>PostgreSQL</span><span>pgvector</span></div>
-      <span class="status">Concept / in design</span>
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Each project shows its real status, so you can see what is finished and what I'm still building.</p>
+
+    <article class="feature">
+      <div>
+        <span class="status s-built">Built</span>
+        <h3>JARVIS AI Assistant</h3>
+        <p>A voice-controlled desktop assistant. It opens apps, monitors the system, remembers past conversations, and shows an animated Iron Man-style HUD.</p>
+        <ul class="tags"><li>Python</li><li>Tkinter</li><li>OpenCV</li><li>Groq API</li></ul>
+        <a class="btn primary" href="https://github.com/karanmolane/jarvis-ai-assistant">View on GitHub</a>
+      </div>
+      <div class="hud" aria-hidden="true"><i></i><i></i><i></i></div>
+    </article>
+
+    <div class="rows">
+      <div class="row">
+        <div><h3>Student Management System</h3><small>Team project</small></div>
+        <p>Manage student records with create, read, update and delete. Comes with a full SRS and project report. Built with Flask, SQLite and HTML/CSS/JS.</p>
+        <span class="status s-built">Built</span>
+      </div>
+      <div class="row">
+        <div><h3>Zippy Dispatch</h3><small>Website</small></div>
+        <p>A responsive delivery service website with a landing page and service sections. Built with HTML and CSS.</p>
+        <span class="status s-built">Built</span>
+      </div>
+      <div class="row">
+        <div><h3>Cafe Management System</h3><small>Web app</small></div>
+        <p>A cafe management app planned like the Student Management System. Documentation is in progress. Built with Python.</p>
+        <span class="status s-wip">In progress</span>
+      </div>
+      <div class="row">
+        <div><h3>SERV-ALL</h3><small>Marketplace</small></div>
+        <p>A servicing marketplace for gadgets, appliances and vehicles. Nearby shops bid in real time and you see the top 3 offers. Planned with FastAPI, PostgreSQL, WebSockets and React Native.</p>
+        <span class="status s-idea">Design stage</span>
+      </div>
+      <div class="row">
+        <div><h3>CCTV Smart Attendance</h3><small>Computer vision</small></div>
+        <p>Automatic attendance from CCTV feeds using face detection and recognition, with embeddings in a vector database. Planned with YOLOv8, ArcFace and pgvector.</p>
+        <span class="status s-idea">Design stage</span>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="skills">
-  <h2>Skills &amp; Expertise</h2>
-  <p class="sub">What I work with and what I'm currently learning.</p>
-  <div class="skillgroup"><h3>Web Development</h3><div class="chips">
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML5</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">CSS3</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">JavaScript</div>
-  </div></div>
-  <div class="skillgroup"><h3>MERN Stack (learning)</h3><div class="chips">
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="">MongoDB</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="" style="filter:invert(1)">Express</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">React</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="">Node.js</div>
-  </div></div>
-  <div class="skillgroup"><h3>Python &amp; AI</h3><div class="chips">
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="" style="filter:invert(1)">Flask</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="">OpenCV</div>
-    <div class="chip">LLM APIs (Groq)</div>
-  </div></div>
-  <div class="skillgroup"><h3>Databases, Core &amp; Tools</h3><div class="chips">
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="">SQLite</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="">C (DSA)</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="">Git</div>
-    <div class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" style="filter:invert(1)">GitHub</div>
-  </div></div>
-</section>
-
-<section id="resources">
-  <h2>Resources</h2>
-  <p class="sub">Quick links if you want to learn more about me or connect.</p>
-  <div class="res">
-    <a class="card" href="Karan_Molane_Resume.pdf" target="_blank" rel="noopener"><div class="ic">📄</div>Resume<small>Open my latest resume</small></a>
-    <a class="card" href="https://github.com/karanmolane" target="_blank" rel="noopener"><div class="ic">🐙</div>GitHub<small>Repos and experiments</small></a>
-    <a class="card" href="https://www.linkedin.com/in/karan-molane-113b34425" target="_blank" rel="noopener"><div class="ic">💼</div>LinkedIn<small>Professional profile</small></a>
-    <a class="card" href="https://x.com/KaranMolane" target="_blank" rel="noopener"><div class="ic">🐦</div>X (Twitter)<small>Updates and thoughts</small></a>
-    <a class="card" href="https://www.freelancer.com/u/karan2467" target="_blank" rel="noopener"><div class="ic">🧑‍💻</div>Freelancer<small>Hire me for projects</small></a>
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">What I use today and what I'm learning now.</p>
+    <div class="skill-grid">
+      <div class="skill"><h3>Web basics</h3><span class="lvl use">Using now</span>
+        <ul><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML5</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">CSS3</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">JavaScript</li></ul></div>
+      <div class="skill"><h3>Python and AI</h3><span class="lvl use">Using now</span>
+        <ul><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="">Flask</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="">OpenCV</li><li>LLM APIs (Groq)</li></ul></div>
+      <div class="skill"><h3>MERN stack</h3><span class="lvl learn">Learning now</span>
+        <ul><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="">MongoDB</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="">Express</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">React</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="">Node.js</li></ul></div>
+      <div class="skill"><h3>Data and tools</h3><span class="lvl use">Using now</span>
+        <ul><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="">SQLite</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="">C (DSA)</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="">Git</li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub</li></ul></div>
+    </div>
   </div>
 </section>
 
-<section id="hire" class="offer">
-  <h2>Work With Me</h2>
-  <p class="sub">Open to internships and freelance projects. Pick one and tell me what you need.</p>
-  <div class="grid">
-    <a class="card" href="#contact" onclick="setType('Internship / Job')"><div class="ic">💼</div><h3>Internship / Job</h3><p>Opportunity at your company.</p></a>
-    <a class="card" href="#contact" onclick="setType('Freelance project')"><div class="ic">⭐</div><h3>Freelance</h3><p>Websites and full-stack apps, project-based.</p></a>
-    <a class="card" href="#contact" onclick="setType('Collaboration')"><div class="ic">🤝</div><h3>Collaborate</h3><p>Open-source or team projects.</p></a>
+<section id="hire">
+  <div class="wrap">
+    <div class="hire-box">
+      <h2>Work with me</h2>
+      <p class="lead">Pick the option that fits and tell me what you need.</p>
+      <div class="opts">
+        <a href="#contact" data-type="Internship / Job"><b>Internship or job</b><span>Add me to your team.</span></a>
+        <a href="#contact" data-type="Freelance project"><b>Freelance project</b><span>Websites and full-stack apps, priced per project.</span></a>
+        <a href="#contact" data-type="Collaboration"><b>Collaborate</b><span>Open-source or team projects.</span></a>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="contact">
-  <h2>Drop A Message</h2>
-  <p class="sub">Send me a message and I'll reply to your email.</p>
-  <form id="f">
-    <label>Your Name *<input id="n" required></label>
-    <label>Your Email *<input id="e" type="email" required></label>
-    <label>Enquiry Type
-      <select id="t"><option>General</option><option>Internship / Job</option><option>Freelance project</option><option>Collaboration</option></select>
-    </label>
-    <label>Message *<textarea id="m" rows="5" required></textarea></label>
-    <input type="checkbox" id="bot" style="display:none" tabindex="-1" autocomplete="off">
-    <button class="btn" id="sb" type="submit">Send Message</button>
-    <p id="status" style="text-align:center;margin:0"></p>
-  </form>
-</section>
-
-<section id="connect">
-  <h2>Connect With Me</h2>
-  <div class="social">
-    <a href="https://github.com/karanmolane" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://www.linkedin.com/in/karan-molane-113b34425" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://x.com/KaranMolane" target="_blank" rel="noopener">X</a>
-    <a href="https://www.freelancer.com/u/karan2467" target="_blank" rel="noopener">Freelancer</a>
+  <div class="wrap contact">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead">Send a message and I'll reply by email. You can also find me here:</p>
+      <ul class="links">
+        <li><a href="https://github.com/karanmolane">GitHub <span>Code and experiments</span></a></li>
+        <li><a href="https://www.linkedin.com/in/karan-molane-113b34425">LinkedIn <span>Professional profile</span></a></li>
+        <li><a href="https://x.com/KaranMolane">X <span>Updates</span></a></li>
+        <li><a href="https://www.freelancer.com/u/karan2467">Freelancer <span>Hire me for projects</span></a></li>
+      </ul>
+    </div>
+    <!-- Paste your Web3Forms access key below so messages reach your inbox. -->
+    <form id="form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New message from karanmolane.is-a.dev">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+      <label>What is this about?
+        <select name="type" id="type">
+          <option>General</option><option>Internship / Job</option><option>Freelance project</option><option>Collaboration</option>
+        </select></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="msg" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
+</main>
 
-<footer>&copy; 2026 Karan Molane &middot; Karmala, Maharashtra, India</footer>
+<footer>
+  <div class="wrap">&copy; 2026 Karan Molane. Karmala, Maharashtra, India.</div>
+</footer>
 
 <script>
-var ACCESS_KEY="58b8d730-ac88-4321-b60d-54effaf38912";
-function setType(v){document.getElementById('t').value=v}
-document.getElementById('f').addEventListener('submit',function(x){
-  x.preventDefault();
-  var st=document.getElementById('status'),sb=document.getElementById('sb');
-  if(document.getElementById('bot').checked)return;
-  sb.disabled=true;sb.textContent='Sending...';st.style.color='#8b949e';st.textContent='';
-  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-    body:JSON.stringify({access_key:ACCESS_KEY,subject:'Portfolio enquiry: '+t.value,from_name:'Portfolio',name:n.value,email:e.value,type:t.value,message:m.value})})
-  .then(function(r){return r.json()})
-  .then(function(d){
-    if(d.success){st.style.color='#3fb950';st.textContent='Message sent! I will reply soon.';document.getElementById('f').reset();}
-    else{throw new Error(d.message)}
-  })
-  .catch(function(){st.style.color='#f85149';st.innerHTML='Could not send. Please email me at <a href="mailto:karanmolane0@gmail.com">karanmolane0@gmail.com</a>.';})
-  .finally(function(){sb.disabled=false;sb.textContent='Send Message';});
+document.querySelectorAll('.opts a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('type').value=a.dataset.type;});
 });
-var roles=['MERN Stack Developer','Python & AI Builder','Freelancer in the making'],i=0,el=document.getElementById('roles');
-setInterval(function(){i=(i+1)%roles.length;el.textContent=roles[i]},2500);
+var form=document.getElementById('form'),msg=document.getElementById('msg');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  msg.className='';msg.textContent='Sending...';
+  fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
+    .then(function(r){
+      return r.json().then(function(d){if(!d.success){throw new Error();}form.reset();msg.className='ok';msg.textContent='Message sent. I will reply by email.';});
+
+    })
+    .catch(function(){msg.className='err';msg.textContent='Message not sent. Check your connection and try again.';});
+});
 </script>
 </body>
-  <section class="hero" id="home">
-  <div class="hero-inner">
-    <picture>
-      <source srcset="images/profile.webp" type="image/webp">
-      <img class="hero-photo" src="images/profile.jpg"
-           alt="Portrait of Karan Molane, full-stack web developer"
-           width="180" height="180">
-    </picture>
-    <div>
-      <h1>Karan Molane</h1>
-      <p class="role">Full-Stack Web Developer | MERN Stack</p>
-      <p class="tagline">I build clean, responsive web apps with React and Node.js. Open to remote work.</p>
-      <a class="btn" href="#contact">Hire me</a>
-      <a class="btn ghost" href="#projects">See my work</a>
-    </div>
-  </div>
-</section>
 </html>
